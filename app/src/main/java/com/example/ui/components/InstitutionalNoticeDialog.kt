@@ -309,7 +309,7 @@ fun InstitutionalNoticeDialog(
                         }
                         Spacer(modifier = Modifier.height(6.dp))
                         Text(
-                            text = "Este aplicativo é assinado com Keystore Oficial de Produção (CN=Fiscalizacao Ambiental DF, OU=Auditoria Fiscal, O=GDF) e desenvolvido exclusivamente para apoio às ações de proteção ao meio ambiente e fiscalização animal.\n\nCaso o Google Play Protect ou antivírus no aparelho do fiscal apresente alerta preventivo por ser uma instalação corporativa externa à Play Store:\n1. Toque em 'Mais detalhes' no alerta do Android;\n2. Toque em 'Instalar assim mesmo';\n3. O app é 100% limpo, sem riscos ou anúncios.",
+                            text = "Este aplicativo é desenvolvido exclusivamente para apoio às ações de proteção ao meio ambiente e fiscalização animal, sem riscos ou anúncios.\n\n• Celulares Samsung (One UI 6/7+):\n   1. Vá em Configurações > Segurança e privacidade > Bloqueador Automático e desative temporariamente para permitir instalar o APK;\n   2. Em 'Instalar apps desconhecidos', autorize o app usado (Meus Arquivos, Chrome ou WhatsApp).\n\n• Google Play Protect / Antivírus:\n   1. Toque em 'Mais detalhes' no alerta do Android;\n   2. Toque em 'Instalar assim mesmo'.",
                             fontSize = 11.5.sp,
                             lineHeight = 16.sp,
                             color = MaterialTheme.colorScheme.onSurface

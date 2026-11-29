@@ -219,7 +219,7 @@ fun AppUpdateDialog(
                                 }
                                 Spacer(modifier = Modifier.height(4.dp))
                                 Text(
-                                    text = "• APK de Produção Oficial: Assinado com Certificado Digital Institucional (Fiscalização Ambiental DF - GDF). Não contém vírus, propagandas ou riscos aos dados do fiscal.\n• Se o Google Play Protect ou Antivírus exibir aviso ('Desenvolvedor não reconhecido' ou 'App bloqueado'):\n   1. No alerta exibido na tela, clique em 'Mais detalhes' (ou seta para baixo);\n   2. Selecione 'Instalar assim mesmo';\n   3. A instalação ocorrerá normalmente.\n• Se o Android acusar 'conflito com o app', desinstale a versão antiga uma única vez antes de instalar o novo APK release.",
+                                    text = "• APK fora da Play Store (Samsung One UI 6/7+):\n   1. Em Configurações > Segurança e privacidade, desative o 'Bloqueador Automático' (Auto Blocker) durante a instalação;\n   2. Autorize 'Instalar apps desconhecidos' para Meus Arquivos / Chrome.\n• Se o Google Play Protect exibir aviso ('App bloqueado' ou 'Desenvolvedor não reconhecido'):\n   1. Clique em 'Mais detalhes' (ou seta para baixo);\n   2. Selecione 'Instalar assim mesmo'.\n• Se o Android acusar 'conflito com o app', desinstale a versão antiga uma única vez antes de instalar o novo APK.",
                                     fontSize = 10.5.sp,
                                     lineHeight = 14.5.sp,
                                     color = MaterialTheme.colorScheme.onTertiaryContainer
